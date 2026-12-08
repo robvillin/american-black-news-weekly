@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>American Black News Weekly — The Lost Tapes Issue</title>
+<meta name="description" content="American Black News Weekly — the paper of Beagle Boyz Entertainment. The Lost Tapes issue: Rob Villin, ten volumes, twenty-three tracks, covered the magazine way." />
+<link rel="icon" type="image/jpeg" href="assets/cover.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,600;0,700;0,800;0,900;1,700&family=Archivo+Narrow:wght@500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #0c0a08; --panel: #171310; --panel-line: #3a2f1d;
+    --gold: #d4af37; --gold-deep: #8a6d1f; --ink: #f3ead2; --ink-dim: #b8ab8d;
+    --paper: #f5efe0;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Archivo", sans-serif; }
+  a { color: var(--gold); }
+  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1rem 3rem; }
+
+  /* ---------- Masthead ---------- */
+  .masthead { text-align: center; padding: 2rem 0 1.1rem; border-bottom: 3px double var(--gold-deep); }
+  .masthead .kicker { font-family: "Archivo Narrow", sans-serif; letter-spacing: .28em; text-transform: uppercase; font-size: .72rem; color: var(--ink-dim); margin: 0 0 .5rem; }
+  .masthead h1 { font-family: "Playfair Display", serif; font-weight: 900; font-size: clamp(2rem, 6.5vw, 3.9rem); line-height: 1.02; margin: 0; color: var(--paper); text-transform: uppercase; }
+  .masthead h1 .gold { color: var(--gold); }
+  .masthead .tagline { margin: .6rem auto 0; color: var(--ink-dim); font-size: .98rem; max-width: 38rem; line-height: 1.5; }
+  .dateline { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; justify-content: center; margin-top: .9rem; font-family: "Archivo Narrow", sans-serif; text-transform: uppercase; letter-spacing: .14em; font-size: .74rem; color: var(--gold); }
+
+  .topnav { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; padding: .9rem 0 0; }
+  .topnav a { font-family: "Archivo Narrow", sans-serif; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; font-size: .78rem; color: var(--ink); text-decoration: none; border: 1px solid var(--panel-line); border-radius: 999px; padding: .42rem .9rem; background: var(--panel); }
+  .topnav a:hover, .topnav a:focus-visible { color: var(--gold); border-color: var(--gold-deep); }
+  .topnav a.hub { color: #14100a; background: var(--gold); border-color: var(--gold); }
+
+  /* ---------- Sections ---------- */
+  section { padding: 2.2rem 0 0; }
+  .sec-head { display: flex; align-items: baseline; gap: 1rem; margin-bottom: 1rem; }
+  .sec-head h2 { font-family: "Playfair Display", serif; font-size: 1.65rem; margin: 0; color: var(--paper); }
+  .sec-head .rule { flex: 1; border-top: 1px solid var(--gold-deep); }
+  .sec-head .tag { font-family: "Archivo Narrow", sans-serif; text-transform: uppercase; letter-spacing: .14em; font-size: .72rem; color: var(--gold); white-space: nowrap; }
+  p { line-height: 1.65; }
+  .dim { color: var(--ink-dim); }
+
+  .btn { display: inline-flex; align-items: center; gap: .5rem; font-family: "Archivo Narrow", sans-serif; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .85rem; text-decoration: none; border-radius: 8px; padding: .7rem 1.15rem; border: 1px solid var(--gold-deep); }
+  .btn-gold { background: var(--gold); color: #14100a; border-color: var(--gold); }
+  .btn-ghost { color: var(--gold); background: transparent; }
+
+  /* ---------- Cover story ---------- */
+  .story { display: grid; gap: 1.4rem; grid-template-columns: 1fr; }
+  @media (min-width: 56rem) { .story { grid-template-columns: 21rem 1fr; } }
+  .story .art img { width: 100%; display: block; border: 1px solid var(--gold-deep); border-radius: 10px; }
+  .story .art figcaption { color: var(--ink-dim); font-size: .82rem; margin-top: .5rem; line-height: 1.5; }
+  .story h3 { font-family: "Playfair Display", serif; font-size: 1.9rem; line-height: 1.15; margin: 0 0 .6rem; color: var(--paper); }
+  .story .byline { font-family: "Archivo Narrow", sans-serif; text-transform: uppercase; letter-spacing: .14em; font-size: .74rem; color: var(--gold); margin: 0 0 1rem; }
+  .covers-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.2rem, 1fr)); gap: .6rem; margin-top: 1.4rem; }
+  .covers-row a { display: block; }
+  .covers-row img { width: 100%; display: block; border-radius: 6px; border: 1px solid var(--panel-line); }
+  .covers-row a:hover img, .covers-row a:focus-visible img { border-color: var(--gold); }
+
+  /* ---------- The reader ---------- */
+  .reader { background: var(--panel); border: 1px solid var(--gold-deep); border-radius: 12px; padding: 1.1rem; text-align: center; }
+  .reader img { max-width: min(34rem, 100%); width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--panel-line); background: #fff; }
+  .reader .controls { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; justify-content: center; margin-top: 1rem; }
+  .reader .count { font-family: "Archivo Narrow", sans-serif; letter-spacing: .12em; text-transform: uppercase; font-size: .8rem; color: var(--ink-dim); min-width: 8.5rem; }
+  .reader button { cursor: pointer; background: transparent; color: var(--gold); border: 1px solid var(--gold-deep); border-radius: 8px; padding: .6rem 1.1rem; font-family: "Archivo Narrow", sans-serif; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: .82rem; }
+  .reader button:disabled { opacity: .35; cursor: default; }
+  .reader .dl { margin-top: 1rem; }
+
+  /* ---------- Models / Sports cards ---------- */
+  .cards { display: grid; gap: 1.25rem; grid-template-columns: 1fr; }
+  @media (min-width: 56rem) { .cards { grid-template-columns: 1fr 1fr; } }
+  .card { background: var(--panel); border: 1px solid var(--panel-line); border-radius: 12px; padding: 1.3rem; }
+  .card .dateline-s { font-family: "Archivo Narrow", sans-serif; text-transform: uppercase; letter-spacing: .16em; font-size: .7rem; color: var(--gold); margin: 0 0 .4rem; }
+  .card h3 { font-family: "Playfair Display", serif; font-size: 1.45rem; margin: 0 0 .6rem; color: var(--paper); }
+  .card video { width: 100%; max-width: 22rem; display: block; margin: 1rem auto 0; border-radius: 8px; border: 1px solid var(--gold-deep); background: #000; }
+
+  /* ---------- Footer ---------- */
+  footer { margin-top: 3rem; border-top: 3px double var(--gold-deep); padding-top: 1.4rem; text-align: center; }
+  footer img { width: min(320px, 60vw); }
+  footer .foot-links { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; justify-content: center; margin: 1rem 0; font-family: "Archivo Narrow", sans-serif; text-transform: uppercase; letter-spacing: .12em; font-size: .78rem; }
+  footer .foot-links a { color: var(--ink); text-decoration: none; }
+  footer .foot-links a:hover { color: var(--gold); }
+  footer p { color: var(--ink-dim); font-size: .85rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <p class="kicker">Est. Las Vegas · The Paper of Beagle Boyz Entertainment</p>
+    <h1>American Black<br />News <span class="gold">Weekly</span></h1>
+    <p class="tagline">The music, the business, and the culture — covered the magazine way, from inside the house that Rob Villin built.</p>
+    <div class="dateline">
+      <span>Las Vegas, Nevada</span>
+      <span>The Lost Tapes Issue</span>
+      <span>Coverage: Music · Business · Sports</span>
+    </div>
+    <nav class="topnav" aria-label="Sections">
+      <a href="https://robvillin.github.io/beagle-boyz-hq/" class="hub">Beagle Boyz HQ — Home</a>
+      <a href="#issue">Read the Issue</a>
+      <a href="#cover-story">Cover Story</a>
+      <a href="#models">Models</a>
+      <a href="#sports">Sports Desk</a>
+      <a href="https://robvillin.github.io/lost-tapes/">Hear the Music</a>
+    </nav>
+  </header>
+
+  <section id="cover-story">
+    <div class="sec-head"><h2>Cover Story</h2><span class="rule"></span><span class="tag">The Lost Tapes</span></div>
+    <div class="story">
+      <figure class="art" style="margin:0">
+        <img src="assets/cover.jpg" alt="American Black News Weekly — The Lost Tapes magazine cover: Rob Villin Builds Beagle Boyz Entertainment His Way" />
+        <figcaption>The current issue — THE LOST TAPES magazine, from American Black News Weekly. Read it page by page below, or take the whole issue as a PDF.</figcaption>
+      </figure>
+      <div>
+        <h3>Rob Villin Builds Beagle Boyz Entertainment His Way</h3>
+        <p class="byline">By American Black News Weekly · Las Vegas</p>
+        <p>Some artists wait for a label to come find them. Rob Villin went the other way. The San Diego–born, Las Vegas–based artist gathered his life's work into one catalogue, cleaned it up song by song, and built his own house to hold it: Beagle Boyz Entertainment — one company with a music label on one side and a general business arm on the other.</p>
+        <p>The centerpiece is <strong>THE LOST TAPES</strong>: ten volumes, twenty-three tracks, every volume in the same black-and-gold frame. The business model is as independent as the music — no chasing fractions of a cent. The music sells direct: a $1 card unlocks its song, a $5 card unlocks the whole run to hear, and the full album is $9 to own. In November the label signed its first artist, Milwaukee battle-rapper <strong>Yo. Dot</strong>, and their record together — “4 Tha Ride” — plays free for every visitor on the music page.</p>
+        <p>This paper is the label's own newsroom: the covers, the videos, the merch, the signings, and the road ahead, covered as it happens. Start with the issue below — then go hear the music it covers.</p>
+        <p>
+          <a class="btn btn-gold" href="https://robvillin.github.io/lost-tapes/">Hear The Lost Tapes</a>
+          <a class="btn btn-ghost" href="https://robvillin.github.io/beagle-boyz-hq/">Visit Beagle Boyz HQ</a>
+        </p>
+        <div class="covers-row" aria-label="The ten volumes — tap a cover to hear it on the music page">
+          <a href="https://robvillin.github.io/lost-tapes/#album-0"><img src="assets/vol1.jpg" alt="The Lost Tapes Vol. 1 cover" loading="lazy" /></a>
+          <a href="https://robvillin.github.io/lost-tapes/#album-1"><img src="assets/vol2.jpg" alt="The Lost Tapes Vol. 2 — On My Grind cover" loading="lazy" /></a>
+          <a href="https://robvillin.github.io/lost-tapes/#album-2"><img src="assets/vol3.jpg" alt="The Lost Tapes Vol. 3 — The Vault cover" loading="lazy" /></a>
+          <a href="https://robvillin.github.io/lost-tapes/#album-3"><img src="assets/vol4.jpg" alt="The Lost Tapes Vol. 4 — Beagle Boyz cover" loading="lazy" /></a>
+          <a href="https://robvillin.github.io/lost-tapes/#album-4"><img src="assets/vol5.jpg" alt="The Lost Tapes Vol. 5 — Lights Go Off cover" loading="lazy" /></a>
+          <a href="https://robvillin.github.io/lost-tapes/#album-5"><img src="assets/vol6.jpg" alt="The Lost Tapes Vol. 6 — Idk Why cover" loading="lazy" /></a>
+          <a href="https://robvillin.github.io/lost-tapes/#album-6"><img src="assets/vol7.jpg" alt="The Lost Tapes Vol. 7 — Hip-Hop cover" loading="lazy" /></a>
+          <a href="https://robvillin.github.io/lost-tapes/#album-7"><img src="assets/vol8.jpg" alt="The Lost Tapes Vol. 8 — Everybody Know cover" loading="lazy" /></a>
+          <a href="https://robvillin.github.io/lost-tapes/#album-8"><img src="assets/vol9.jpg" alt="The Lost Tapes Vol. 9 — Do'$ and Don't$ cover" loading="lazy" /></a>
+          <a href="https://robvillin.github.io/lost-tapes/#album-9"><img src="assets/vol10.jpg" alt="The Lost Tapes Vol. 10 — 4 Tha Ride cover" loading="lazy" /></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="issue">
+    <div class="sec-head"><h2>The Issue</h2><span class="rule"></span><span class="tag">Read It Here</span></div>
+    <div class="reader">
+      <img id="pageImg" src="assets/pages/page-01.jpg" alt="American Black News Weekly — The Lost Tapes issue, page 1" />
+      <div class="controls">
+        <button id="prevBtn" type="button">← Previous</button>
+        <span class="count" id="pageCount">Page 1 of 57</span>
+        <button id="nextBtn" type="button">Next →</button>
+      </div>
+      <div class="dl">
+        <a class="btn btn-gold" href="assets/american-black-news-weekly-lost-tapes-issue.pdf" download>Download the Whole Issue (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="models">
+    <div class="sec-head"><h2>Models</h2><span class="rule"></span><span class="tag">The Face on the Screen</span></div>
+    <div class="cards">
+      <article class="card">
+        <p class="dateline-s">Models Desk</p>
+        <h3>Layla, in the Red Light Edition</h3>
+        <p>When Rob Villin T.V. needed a face for its welcoming commercial, Layla carried the screen — the Red Light Edition spot now runs as the label's calling card on YouTube, Facebook and Instagram, with her name in red across the close: <strong>@Laylaredcakesbigcakes</strong>.</p>
+        <video controls playsinline preload="metadata" src="assets/rob-villin-tv-commercial.mp4" aria-label="Rob Villin T.V. — Red Light Edition welcoming commercial featuring Layla"></video>
+      </article>
+      <article class="card" id="sports">
+        <p class="dateline-s">Sports Desk</p>
+        <h3>College ball, Rob's way</h3>
+        <p>Rob follows college basketball and college football and makes his own picks — the Sports Desk is where those picks and the talk around them live, in the American Black News Weekly voice.</p>
+        <p class="dim">Picks are Rob's own calls, shared for the conversation. Tickets are his to punch in — nobody here places a bet for anybody.</p>
+      </article>
+    </div>
+  </section>
+
+  <footer>
+    <img src="assets/bbe-wordmark.png" alt="Beagle Boyz Entertainment — gold graffiti wordmark with crown, founded by Rob Villin" />
+    <div class="foot-links">
+      <a href="https://robvillin.github.io/beagle-boyz-hq/">Beagle Boyz HQ</a>
+      <a href="https://robvillin.github.io/lost-tapes/">The Lost Tapes — Music Page</a>
+      <a href="#issue">Read the Issue</a>
+      <a href="#sports">Sports Desk</a>
+    </div>
+    <p>© <span id="yr"></span> American Black News Weekly · A Beagle Boyz Entertainment publication · Las Vegas, Nevada</p>
+  </footer>
+
+</div>
+
+<script>
+  document.getElementById("yr").textContent = new Date().getFullYear();
+
+  /* ---------- Issue reader ---------- */
+  (function () {
+    var TOTAL = 57, page = 1;
+    var img = document.getElementById("pageImg");
+    var count = document.getElementById("pageCount");
+    var prev = document.getElementById("prevBtn");
+    var next = document.getElementById("nextBtn");
+    function pad(n) { return (n < 10 ? "0" : "") + n; }
+    function show(n) {
+      page = Math.min(TOTAL, Math.max(1, n));
+      img.src = "assets/pages/page-" + pad(page) + ".jpg";
+      img.alt = "American Black News Weekly — The Lost Tapes issue, page " + page;
+      count.textContent = "Page " + page + " of " + TOTAL;
+      prev.disabled = page <= 1;
+      next.disabled = page >= TOTAL;
+      [page + 1, page - 1].forEach(function (p) {
+        if (p >= 1 && p <= TOTAL) { var i = new Image(); i.src = "assets/pages/page-" + pad(p) + ".jpg"; }
+      });
+    }
+    prev.addEventListener("click", function () { show(page - 1); });
+    next.addEventListener("click", function () { show(page + 1); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft") show(page - 1);
+      if (e.key === "ArrowRight") show(page + 1);
+    });
+    show(1);
+  })();
+
+  /* ---------- View counter (CounterAPI v2, workspace beagleboyz-losttapes) ---------- */
+  (function () {
+    try {
+      fetch("https://api.counterapi.dev/v2/beagleboyz-losttapes/abnw-views/up", { method: "GET", keepalive: true }).catch(function () {});
+    } catch (e) {}
+  })();
+</script>
+</body>
+</html>
